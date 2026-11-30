@@ -95,7 +95,7 @@ Do NOT copy the `privacy.html` head block verbatim — it has `noindex, follow`.
 **Content:**
 - H1: "Contact"
 - Brief note: for bug reports, feedback, or general questions
-- Email: `contact@pvfreund.com` as a `mailto:` link
+- Email: `contact@raghulbabu.com` as a `mailto:` link
 - Honest response time note (e.g., "I'll get back to you when I can")
 
 **No contact form** — static GitHub Pages site, email only.

@@ -3,7 +3,7 @@ Application : Webapp
 Type : Static site
 Domain : spiritlevel.online
 Hosted in : Github pages
-contact : contact@pvfreund.com
+contact : contact@raghulbabu.com
 privacy : no collection of data except goatcounter, where how many are visiting my site.
 
 ## App 
